@@ -16,5 +16,5 @@
 ### Architecture
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="SnackSip Architecture" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="SnackSip Architecture" width="100%" />
 </div>
